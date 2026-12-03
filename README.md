@@ -1,32 +1,23 @@
-### Hi 👋 I’m Ugur Maharramov
+# Hi :wave: I'm Ugur Maharramov
 
-- 👨🏽‍💻 I’m currently working for **EDUAZ CO**
-- 🌱 I’m currently learning **PHP LARAVEL**
+- :office: PHP Developer at APA
+- :round_pushpin: Baku, Azerbaijan
 
+## :mailbox: How to reach me
 
-#### 📫 How to reach me
+<a href="https://www.linkedin.com/in/ugurmaharramov" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn"></a>&nbsp;
+<a href="https://gitlab.com/Ugur195" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="32" height="32" alt="GitLab"></a>&nbsp;
+<a href="https://t.me/Ugur_Maharramov" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/telegram.svg" width="32" height="32" alt="Telegram"></a>&nbsp;
+<a href="https://www.instagram.com/ugur_maharramov/" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/instagram.svg" width="32" height="32" alt="Instagram"></a>
 
-<a href="https://www.linkedin.com/in/ugurmaharramov">
-    <img align="left" width="20px" src="https://simpleicons.vercel.app/linkedin/000">
-</a>
+## :hammer_and_wrench: Languages and tools
 
-<a href="https://t.me/Ugur_Maharramov">
-    <img align="left" width="20px" src="https://simpleicons.vercel.app/telegram/000">
-</a>
-
-<a href="https://www.instagram.com/ugur_maharramov">
-    <img align="left" width="20px" src="https://simpleicons.vercel.app/instagram/000">
-</a>
-
-<br>
-
-#### 👨🏻‍💻 Languages and tools
-
-<img align="left" width="20px" src="https://simpleicons.vercel.app/php/000">
-<img align="left" width="20px" src="https://simpleicons.vercel.app/laravel/000">
-<img align="left" width="20px" src="https://simpleicons.vercel.app/mysql/000">
-<img align="left" width="20px" src="https://simpleicons.vercel.app/postgresql/000">
-<img align="left" width="20px" src="https://simpleicons.vercel.app/postman/000">
-<img align="left" width="20px" src="https://simpleicons.vercel.app/jquery/000">
-<img align="left" width="20px" src="https://simpleicons.vercel.app/git/000">
-
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40" alt="PHP">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="40" height="40" alt="Laravel">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" width="40" height="40" alt="jQuery">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40" height="40" alt="Postman">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="40" height="40" alt="GitLab">
